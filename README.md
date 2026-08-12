@@ -16,6 +16,12 @@ Covers relational fundamentals, query writing, joins, aggregation, subqueries, C
 
 [Read the SQL Interview and Technical Assessment Handbook](outputs/SQL_Interview_Technical_Assessment_Handbook.md)
 
+### Core Java Interview and Technical Assessment Handbook
+
+Covers Java language fundamentals, object-oriented design, collections, generics, exceptions, streams, concurrency, virtual threads, JVM internals, class loading, garbage collection, modern Java features, technical-assessment exercises, and worked solutions.
+
+[Read the Core Java Interview and Technical Assessment Handbook](outputs/Core_Java_Interview_Technical_Assessment_Handbook.md)
+
 ## Recommended use
 
 1. Read one subject at a time and explain each concept aloud without notes.
@@ -36,4 +42,3 @@ Covers relational fundamentals, query writing, joins, aggregation, subqueries, C
 ## Format
 
 The material is written in Markdown for easy reading directly on GitHub.
-
